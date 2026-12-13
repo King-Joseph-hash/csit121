@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: black;
+  background-color: #F2F2F2;
+  background-image: url("background_image.webp");
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.site-header {
+  background-color: #244A73;
+  color: white;
+  padding: 16px 20px;
+  border-bottom: 4px solid #4A90D9;
+}
+
+.site-title {
+  margin: 0 auto 12px;
+  max-width: 900px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.main-nav {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding: 8px 14px;
+  color: white;
+  background-color: navy;
+  text-decoration: none;
+  border: 1px solid #4A90D9;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+  background-color: #4A90D9;
+  color: black;
+}
+
+.nav-list a[aria-current="page"] {
+  background-color: #9EDEC3;
+  color: black;
+  font-weight: bold;
+}
+
+.page-main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 24px;
+  background-color: white;
+  border: 1px solid silver;
+}
+
+h1 {
+  margin-top: 0;
+  color: #244A73;
+  font-size: 28px;
+}
+
+h2 {
+  color: #244A73;
+  font-size: 20px;
+  margin-top: 24px;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: black;
+}
+
+a {
+  color: #244A73;
+}
+
+a:hover,
+a:focus {
+  color: navy;
+}
+
+.abstract-box {
+  background-color: #9EDEC3;
+  color: black;
+  padding: 16px;
+  border-left: 5px solid #244A73;
+  margin-bottom: 20px;
+}
+
+.abstract-box h2 {
+  margin-top: 0;
+}
+
+.pullquote {
+  margin: 20px 0;
+  padding: 14px 18px;
+  background-color: #F2F2F2;
+  color: black;
+  border-left: 6px solid #F4C27A;
+  font-size: 18px;
+}
+
+.glossary-section {
+  margin-top: 24px;
+}
+
+.glossary-list dt {
+  font-weight: bold;
+  color: #244A73;
+  margin-top: 14px;
+}
+
+.glossary-list dd {
+  margin-left: 20px;
+  margin-top: 4px;
+  color: black;
+}
+
+.site-footer {
+  max-width: 900px;
+  margin: 24px auto 32px;
+  padding: 16px 20px;
+  background-color: #F2F2F2;
+  border-top: 3px solid #244A73;
+  color: black;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .nav-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-list a {
+    display: block;
+  }
+}
+

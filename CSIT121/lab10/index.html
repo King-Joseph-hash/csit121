@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Publishing Notes - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <p class="site-title">Digital Publishing Notes</p>
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="chapter-one.html">Chapter One</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <article>
+      <h1>Digital Publishing with WAI-ARIA</h1>
+
+      <section role="doc-abstract" class="abstract-box">
+        <h2>Overview</h2>
+        <p>
+          This project shares what I learned about Digital Publishing WAI-ARIA after doing some research and extracting
+          information from multiple sources. Regular web tags tell a browser basic layout details, yet books and long
+          articles have parts like chapters, notes, and glossaries. Adding publishing roles gives assistive tools
+          clearer information about how a document is built. I made five linked pages so each part of the topic can be explaind as thoroughly as posible. You can move between the pages from the top bar at any time.
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>Using Book Roles on Web Pages</h2>
+        <p>
+          At first I thought normal section and article tags were enough for almost any page I coded. Long readings work
+          differently when people jump between sections or look up a quick term. The W3C digital publishing roles give
+          those spots clear labels that screen readers can recognize. That helps someone reading a long guide keep track
+          of where they are. It also gave me a practical way to test accessibility roles on a real multi-page site.
+        </p>
+        <p>
+          Native HTML elements already carry built-in meaning and keyboard behavior for many common parts of a page. As Timo Övermark explains in the IAAP Nordic Chapter webinar and freeCodeCamp shows in its ARIA lessons, plain HTML should come first whenever a matching element exists. Adding ARIA roles or attributes on top of markup only helps when HTML alone does not describe the structure or state. Using the wrong role or adding extra attributes without need can confuse screen readers instead of helping them. Testing pages with real assistive tools and checking how links and headings behave makes a big difference.
+        </p>
+        <blockquote role="doc-pullquote" class="pullquote">
+          Publishing roles and semantic HTML work best together when each section has a clear purpose.
+        </blockquote>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Next up: <a href="chapter-one.html">Chapter One:</a></p>
+  </footer>
+</body>
+
+</html>

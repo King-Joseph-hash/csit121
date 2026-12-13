@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glossary - Publishing Terms</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <p class="site-title">Digital Publishing Notes</p>
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chapter-one.html">Chapter One</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="glossary.html" aria-current="page">Glossary</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <article>
+      <h1>Glossary</h1>
+
+      <section class="content-section">
+        <h2>Terms Used in This Project</h2>
+        <p>
+          A glossary gives readers a single place to look up terms they run into while reading other sections. Using
+          role="doc-glossary" identifies the term list as a glossary section in digital publishing markup. Putting terms
+          in a definition list keeps each label paired with its meaning. That layout works well on both wide desktop
+          screens and narrow mobile screens. Anyone can reach this page from the top menu on any other page.
+        </p>
+        <p>
+          Knowing when to use doc-abstract versus doc-pullquote is easier when the definitions sit side by side. Mixing up roles
+          happens easily when you first learn ARIA terms. Short, clear descriptions help avoid confusion without adding
+          extra clutter. Every term here connects back to what I used on the other pages.
+        </p>
+        <p>
+          Having a dedicated glossary page adds another clear section to the website. Each HTML file uses semantic tags,
+          clear headings, and at least three paragraphs. All styling stays inside styles.css, and no inline styles were
+          added anywhere. Running the files through HTML and CSS validators helps make sure there are no errors or
+          warnings. From here you can head back to <a href="index.html">Home</a>.
+        </p>
+        <blockquote role="doc-pullquote" class="pullquote">
+          A glossary pairs each term with a plain meaning so readers do not get stuck on unfamiliar labels.
+        </blockquote>
+        <p>
+          Both freeCodeCamp and Timo Övermark remind developers that ARIA roles, states, and properties work on top of HTML markup. Native elements such as nav, main, header, footer, button, and heading tags already cover many needs on their own. When an extra role is added, such as a publishing role or a live region or label attribute, it should match the real element on the page. Checking terms in a glossary makes it easier to pick the right role for each job.
+        </p>
+      </section>
+
+      <section role="doc-glossary" class="glossary-section">
+        <h2>Definitions</h2>
+        <dl class="glossary-list">
+          <dt>doc-chapter</dt>
+          <dd>Marks a main chapter section inside a digital publication.</dd>
+
+          <dt>doc-abstract</dt>
+          <dd>Marks a short overview or summary of a chapter or document.</dd>
+
+          <dt>doc-pullquote</dt>
+          <dd>Marks a quote pulled from nearby text to highlight an existing point.</dd>
+
+          <dt>doc-noteref and doc-footnote</dt>
+          <dd>Links a note reference in the text to its matching footnote.</dd>
+
+          <dt>doc-glossary</dt>
+          <dd>Marks a list or section of terms and their definitions.</dd>
+        </dl>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Return to <a href="index.html">Home</a>, <a href="chapter-one.html">Chapter One</a>, <a
+        href="notes.html">Notes</a>, or <a href="sources.html">Sources</a>.</p>
+  </footer>
+</body>
+
+</html>

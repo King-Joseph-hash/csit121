@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes - Reference Links and Navigation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <p class="site-title">Digital Publishing Notes</p>
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chapter-one.html">Chapter One</a></li>
+        <li><a href="notes.html" aria-current="page">Notes</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <article>
+      <h1>Notes and Cross-Links</h1>
+
+      <section class="content-section">
+        <h2>Connecting Notes and Backlinks</h2>
+        <p>
+          Reading technical material often involves jumping to a note and coming right back to the sentence you were
+          reading. Roles like doc-noteref, doc-footnote, and doc-backlink describe that link relationship for publishing
+          tools. Even when a page is simple, linking a note marker to its explanation makes the text easier to follow.
+          If an "id" or "link" target is wrong, the jump lands in the wrong place. Testing every link by clicking through
+          the pages catches small mistakes quickly.
+        </p>
+        <p>
+          Just like connected sensors or nodes in a network pass information along a path, links connect ideas across
+          pages. If one page has a broken link, a reader hits a dead end instead of moving smoothly to the next topic.
+          Keeping the navigation bar the same on every file helps people find their way around without guessing. You can
+          jump from here straight to the <a href="glossary.html">Glossary</a> or check <a
+            href="sources.html">Sources</a>. Consistent links make separate files feel like one site.
+        </p>
+        <p>
+          ARIA attributes also help label landmarks, describe elements, and show the current page in a menu. Timo Övermark points out that using aria-current="page" tells screen reader users which page link is active right now. FreeCodeCamp also explains how attributes like aria-label, aria-labelledby, and aria-describedby connect extra text to elements when needed. Using clear link text and matching id values keeps navigation predictable across every page.
+        </p>
+        <blockquote role="doc-pullquote" class="pullquote">
+          Matching link targets and clear page indicators keep navigation predictable across every linked page.
+        </blockquote>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Check definitions in the <a href="glossary.html">Glossary</a> or go back <a href="index.html">Home</a>.</p>
+  </footer>
+</body>
+
+</html>

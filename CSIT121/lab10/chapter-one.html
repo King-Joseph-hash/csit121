@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter One - Chapters and Pull Quotes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <p class="site-title">Digital Publishing Notes</p>
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chapter-one.html" aria-current="page">Chapter One</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <article>
+      <h1>Chapter One: Chapters, Abstracts, and Pull Quotes</h1>
+
+      <section class="content-section">
+        <h2>Structuring a Chapter</h2>
+        <p>
+          Putting role="doc-chapter" on the main article marks it as a chapter inside a digital publication. When I
+          built this page, that role made the main reading block easy to spot in the markup. I kept headings in order
+          from h1 to h2 so the outline stays clear for anyone scanning the page. Short sections help break up longer
+          explanations so a reader does not get lost. Each section stays focused on one part of the chapter at a time.
+        </p>
+        <p>
+          An opening summary tells readers right away what a chapter covers before they read every line. Using
+          role="doc-abstract" labels that summary block for assistive tools. In my own study notes, a brief summary at
+          the top saves time when I am reviewing for class. The light green #9EDEC3 box sets the summary apart cleanly
+          without making the text hard to read. Right after it, the main sections pick up the full explanation.
+        </p>
+        <p>
+          Pull quotes call attention to a sentence or idea already present in the surrounding text. Role="doc-pullquote"
+          marks that kind of repeated highlight rather than a brand-new note or side comment. Instead of forcing a
+          reader to hunt for the main point, a pull quote brings it forward on the page. A warm #F4C27A left border
+          gives it a distinct look while keeping dark text easy to read. Checking contrast early saved me from fixing
+          hard-to-read text later.
+        </p>
+        <blockquote role="doc-pullquote" class="pullquote">
+          A pull quote repeats an existing highlight from the chapter so readers can spot the main idea quickly.
+        </blockquote>
+        <p>
+          According to freeCodeCamp's ARIA lessons and Timo Övermark's webinar, adding a role attribute only tells assistive technology what an element represents. A role does not add interactive behavior by itself or replace good heading order and plain HTML tags. When a quote sits inside a blockquote element with role="doc-pullquote", screen readers get both the quote container and the publishing role. Keeping visual styling clean with CSS also helps sighted readers notice the callout without clutter.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Next up: <a href="notes.html">Notes</a> or back to <a href="index.html">Home</a>.</p>
+  </footer>
+</body>
+
+</html>
